@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Quiz Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header><strong>QUIZ<span>ARENA.</span></strong><small>THE KNOWLEDGE GAME</small></header>
+    <main>
+        <section id="home" class="panel">
+            <div class="hero"><small>THE NEXT CHALLENGE</small>
+                <h1>Think fast.<br>Play smart.</h1>
+                <p>A fresh round of real-world trivia every time.</p>
+            </div>
+            <form id="setup"><label>Player name<input id="player" required maxlength="30"
+                        placeholder="Enter your name"></label><label>Difficulty<select id="difficulty">
+                        <option value="30">Classic · 30 seconds</option>
+                        <option value="20">Rapid · 20 seconds</option>
+                        <option value="12">Expert speed · 12 seconds</option>
+                    </select></label>
+                <p id="pool"></p><button>Enter the arena →</button>
+            </form>
+            <h2>Local leaderboard</h2>
+            <ol id="leaders"></ol>
+        </section>
+        <section id="game" class="panel" hidden>
+            <div class="stats">
+                <div>ROUND <b id="round"></b></div>
+                <div>POINTS <b id="points">0</b></div>
+                <div>STREAK <b id="streak">0</b></div>
+                <div>TIME <b id="time"></b></div>
+            </div><progress id="progress" max="10"></progress>
+            <div class="tag" id="category"></div>
+            <h2 id="question"></h2>
+            <div id="answers"></div>
+            <div id="feedback" role="status"></div>
+            <div class="actions"><button id="half" class="secondary">50:50</button><button id="extra"
+                    class="secondary">+10 seconds</button><button id="next" disabled>Next →</button></div><button
+                id="quit" class="link">Leave round</button>
+        </section>
+        <section id="result" class="panel" hidden>
+            <div class="hero"><small>ROUND COMPLETE</small>
+                <h1 id="resultTitle"></h1>
+                <p id="summary"></p>
+            </div>
+            <h2>Answer review</h2>
+            <div id="review"></div><button id="again">New player / new round →</button>
+        </section>
+    </main>
+    <footer>QUIZ ARENA / PLAY · LEARN · REPEAT</footer>
+</body>
+
+</html>
